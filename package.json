@@ -1,6 +1,6 @@
 {
   "name": "@anandommi/osm-route-planner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Heading-aware shortest path over an OpenStreetMap (.osm) road graph: oneway-aware Dijkstra with no U-turns, oriented poses and GeoJSON output.",
   "main": "index.js",
   "files": [
