@@ -1,4 +1,4 @@
-# How osm-route-planner works
+# How osm-path-planner works
 
 This page explains what happens inside the package, from reading the `.osm` file to returning a route with poses.
 

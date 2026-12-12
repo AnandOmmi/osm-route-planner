@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 — 2026-12-12
+
+- Renamed package from `@anandommi/osm-route-planner` to `osm-path-planner` (unscoped) and the GitHub repo to `AnandOmmi/osm-path-planner`. The API is unchanged: replace the old package name in your `require` calls.
+- Updated the npm description and keywords so the package is easier to find.
+
 ## 0.1.1 — 2026-11-26
 
 First release.

@@ -1,21 +1,21 @@
-# @anandommi/osm-route-planner
+# OSM Path Planner (osm-path-planner)
 
-[![CI](https://github.com/AnandOmmi/osm-route-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/AnandOmmi/osm-route-planner/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/@anandommi/osm-route-planner)](https://www.npmjs.com/package/@anandommi/osm-route-planner)
+[![CI](https://github.com/AnandOmmi/osm-path-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/AnandOmmi/osm-path-planner/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/osm-path-planner)](https://www.npmjs.com/package/osm-path-planner)
 
-Heading-aware shortest path over an OpenStreetMap (`.osm` XML) road graph.
+OSM Path Planner (also searched as `osmpathplanner` or OSM route planner): heading-aware shortest path over an OpenStreetMap (`.osm` XML) road graph.
 Respects `oneway` tags and never turns more than 90° from the current heading.
 
 ## Install
 
 ```bash
-npm install @anandommi/osm-route-planner
+npm install osm-path-planner
 ```
 
 ## Usage
 
 ```js
-const { planRouteFromFile, quatFromBearing } = require('@anandommi/osm-route-planner');
+const { planRouteFromFile, quatFromBearing } = require('osm-path-planner');
 
 const result = planRouteFromFile('./map.osm', {
   start: { position: { lat: 12.97001, lon: 77.59001 }, orientation: quatFromBearing(45) },
@@ -57,7 +57,7 @@ To plan route after route, start each new leg where the previous one ended:
 All legs at once:
 
 ```js
-const { parseOsm, planMultiRoute, quatFromBearing } = require('@anandommi/osm-route-planner');
+const { parseOsm, planMultiRoute, quatFromBearing } = require('osm-path-planner');
 
 const graph = parseOsm(osmText);
 const trip = planMultiRoute(graph, {
