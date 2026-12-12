@@ -1,7 +1,7 @@
 {
-  "name": "@anandommi/osm-route-planner",
-  "version": "0.1.1",
-  "description": "Heading-aware shortest path over an OpenStreetMap (.osm) road graph: oneway-aware Dijkstra with no U-turns, oriented poses and GeoJSON output.",
+  "name": "osm-path-planner",
+  "version": "0.2.0",
+  "description": "OSM Path Planner (osmpathplanner): heading-aware shortest path / route planner over an OpenStreetMap (.osm) road graph. Oneway-aware Dijkstra with no U-turns, oriented poses and GeoJSON output.",
   "main": "index.js",
   "files": [
     "index.js",
@@ -19,9 +19,16 @@
   "keywords": [
     "osm",
     "openstreetmap",
-    "routing",
-    "dijkstra",
+    "osm-path-planner",
+    "osmpathplanner",
+    "path-planner",
     "path-planning",
+    "route-planner",
+    "routing",
+    "shortest-path",
+    "pathfinding",
+    "dijkstra",
+    "geojson",
     "heading"
   ],
   "license": "BSD-3-Clause",
@@ -34,11 +41,11 @@
   "author": "Anand (https://github.com/AnandOmmi)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AnandOmmi/osm-route-planner.git"
+    "url": "git+https://github.com/AnandOmmi/osm-path-planner.git"
   },
-  "homepage": "https://github.com/AnandOmmi/osm-route-planner#readme",
+  "homepage": "https://github.com/AnandOmmi/osm-path-planner#readme",
   "bugs": {
-    "url": "https://github.com/AnandOmmi/osm-route-planner/issues"
+    "url": "https://github.com/AnandOmmi/osm-path-planner/issues"
   },
   "publishConfig": {
     "access": "public"

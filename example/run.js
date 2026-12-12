@@ -1,5 +1,5 @@
 const path = require('path');
-const { planRouteFromFile, quatFromBearing } = require('..');   // = require('@anandommi/osm-route-planner') once installed
+const { planRouteFromFile, quatFromBearing } = require('..');   // = require('osm-path-planner') once installed
 
 const result = planRouteFromFile(path.join(__dirname, 'map.osm'), {
   start: { position: { lat: 12.97001, lon: 77.59001 }, orientation: quatFromBearing(45) },  // near node 1, facing NE
